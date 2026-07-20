@@ -17,6 +17,9 @@
 	"entrypoints": {
 		"main": [
 			"archives.tater.createscaffolding.CreateStyleScaffolding"
+		],
+		"client": [
+			"archives.tater.createscaffolding.CreateStyleScaffoldingClient"
 		]
 	},
 	"mixins": [
